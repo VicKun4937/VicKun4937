@@ -1,16 +1,18 @@
-## Hi there 👋
+## 👋 Hi there
 
-<!--
-**VicKun4937/VicKun4937** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a spreadsheet engine developer with 8+ years of experience in building excel data systems.And I am a 13 years+ web font developer.
 
-Here are some ideas to get you started:
+I specialize in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Spreadsheet core architecture
+- Pivot table engine design
+- Chart rendering systems
+- Shape & drawing infrastructure
+- Excel compatibility (including XML parsing & rendering)
+- High-performance data processing
+
+I enjoy building structured, scalable, and deterministic systems — especially those that handle complex data transformations and visualizations.
+
+Currently working on building a powerful open-source spreadsheet ecosystem.
+
+Always interested in deep technical discussions.
